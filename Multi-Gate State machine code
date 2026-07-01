@@ -1,0 +1,33 @@
+# models.py - Multi-Gate Verification Database Schema
+import sqlite3
+from datetime import datetime
+
+def initialize_multigate_schema():
+    """
+    Initializes the elite relational tracking tables for the 
+    invite-only multi-gate verification architecture.
+    """
+    connection = sqlite3.connect('instance/hnw_gatekeeper.db')
+    cursor = connection.cursor()
+
+    # Create the high-security project tracking table
+    cursor.execute('''
+        CREATE TABLE IF NOT EXISTS hnw_project_vault (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            client_name TEXT NOT NULL,
+            verified_id_status TEXT DEFAULT 'PENDING',
+            council_plans_status TEXT DEFAULT 'PENDING',
+            nda_signature_status TEXT DEFAULT 'UNSIGNED',
+            contract_scope_status TEXT DEFAULT 'UNSIGNED',
+            financial_clearance_status TEXT DEFAULT 'UNPAID',
+            current_operational_gate INTEGER DEFAULT 1,
+            timestamp_updated TEXT NOT NULL
+        )
+    ''')
+    
+    connection.commit()
+    connection.close()
+    print("[+] Zero-Trust Multi-Gate Schema deployed successfully.")
+
+if __name__ == "__main__":
+    initialize_multigate_schema()
