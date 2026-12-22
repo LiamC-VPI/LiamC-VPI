@@ -1,9 +1,6 @@
 # Liam Chillery (`Creator01`)
 
-[![Role](https://shields.io)](https://architect.vpihive.com)
-[![Field Ops](https://shields.io)](https://vpi.vpihive.com)
-[![Stack](https://shields.io)](https://dark.vpihive.com/architecture)
-[![Jurisdiction](https://shields.io)](https://dark.vpihive.com/terms)
+[![Role](https://img.shields.io/badge/Founder_%26_Architect-Principal_Systems-f59e0b)](https://architect.vpihive.com) [![Field Ops](https://img.shields.io/badge/Security_Field_Ops-16%2B_Years-10b981)](https://vpi.vpihive.com) [![Stack](https://img.shields.io/badge/Stack-Rust_%7C_Zig_%7C_Go_%7C_Python-0f172a)](https://dark.vpihive.com/architecture) [![Jurisdiction](https://img.shields.io/badge/Aberdeen-Scots_Law-38bdf8)](https://dark.vpihive.com/terms)
 
 ### Founder & Principal Systems Architect | Security Researcher | Forensic Data Engineer
 
