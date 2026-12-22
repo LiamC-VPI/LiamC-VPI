@@ -1,50 +1,47 @@
-# Liam Chillery
+# Liam Chillery (`Creator01`)
 
-### Technical Systems Architect | Security Researcher | Forensic Systems Auditor
+### Founder & Principal Systems Architect | Security Researcher | Forensic Data Engineer
 
-Primary operator and developer behind the **Vulnerability & Penetration Index (VPI-X)** platform. I specialize in system latency mapping, relational database auditing, secure user-onboarding flows, and the technical investigation of hardware and software command discrepancies. 
-
-Combining **16 years of practical security field operations** with advanced data-mining pipelines to analyze, audit, and fortify enterprise perimeters from the inside out.
+Founder and sole systems architect behind the **VPI Sovereign Ecosystem**, **VeriTempus**, and **Threshold Walker**. Combining **16 years of practical security field operations** with bare-metal polyglot engineering (**Rust, Zig, Go, Python**), I build zero-retention cryptographic infrastructure, Bitcoin-anchored audit systems, and self-hosted decentralized networks from Aberdeen, Scotland under Scots Law.
 
 ---
 
-## 🛠️ Tech Stack & Tooling Architecture
+### Production Infrastructure & Engineering Stack
 
-*   **Development & Prototyping:** Replit (AI-Accelerated Engineering) | Git | GitHub Version Control
-*   **Systems Analytics & Logic:** Relational Database Architecture | Excel Logic | Advanced Data Modeling
-*   **Infrastructure & Forensics:** Network Topology Auditing | System Latency Mapping | Server Log Forensic Cross-Examination
-*   **Current Academic Track:** Access to Networking (SCQF Level 6) — North East Scotland College (NESCol)
-
----
-
-## 🚀 Active Project Ecosystem
-
-### 🔹 The VPI-X Platform (In Active R&D)
-An ultra-exclusive risk-scoring engine designed to calculate physical perimeters, digital smart-home mainframes, and human response details as a single, fully integrated asset ecosystem.
-*   **Core Logic:** Multi-vector matrix modeling featuring dynamic, conditional Risk-Coupling Modifiers.
-*   **Architecture:** Password-protected front-end user validation and identity verification gate checkpoints developed via secure **Replit** and **GitHub** deployment workflows.
-*   **Data Handling:** Strict Zero-Digital-Footprint (ZDF) parameters utilizing hardware-encrypted cold-storage vault systems.
-
-### 🔹 Forensic Systems & Regulatory Auditing
-Independent reverse-engineering of complex enterprise mainframe database latencies. 
-*   **Validation:** Engineered an exhaustive, evidence-based 41-page forensic systems dossier mapping out 1-hour 35-minute log batching discrepancies and statutory compliance defects.
-*   **Impact:** Documented data models currently ingested into active regulatory and ministerial tracking networks at the highest corporate and governmental levels in Scotland.
+- **Systems & Cryptography:** Rust (`POSIX mlock()` pinned volatile RAM, `write_volatile` zeroization), Zig (`XChaCha20Poly1305`, constant-time `SHA-256` / `HMAC`), Go, Python (`FastAPI`), Linux/WSL bare-metal orchestration.
+- **Forensics & Data Integrity:** Relational database auditing, system latency mapping, automated OCR/differential forensic pipelines, UK GDPR Article 5(1)(e) & ISO/IEC 27001 A.8.10 zero-retention compliance.
+- **Sovereign Settlement & Comms:** Non-custodial Monero (`XMR`), Bitcoin (`BTC`), Lightning Network (`BOLT11`), OpenTimestamps (`.ots`), ActivityPub (Fediverse), Matrix E2EE, and `ntfy` push telemetry.
 
 ---
 
-## 📅 5-Year Milestone Matrix
+### Live Sovereign Ecosystem
 
-*   **Phase 1 (2026–2027):** Formalize foundational network topography, virtualization environments, and routing scripts via NESCol City & Altens Engineering labs.
-*   **Phase 2 (2027–2029):** Advance to HND Cyber Security / Cloud Infrastructure tracks, focusing on automated penetration testing and script compiled obfuscation.
-*   **Phase 3 (2029–2031):** Complete BSc (Hons) & Postgraduate Master of Science (MSc) pathways to establish absolute peer-reviewed authority for the VPI-X whitepapers.
+| Platform | Live Endpoint | Core Function |
+| :--- | :--- | :--- |
+| **VPI Going Dark** | [dark.vpihive.com](https://dark.vpihive.com) | Zero-disk `POSIX mlock()` volatile RAM dead-drop, Canary Tripwires & `.ots` Proof-of-Burn (`Rust + Zig + Go`) |
+| **VPi Solutions** | [vpi.vpihive.com](https://vpi.vpihive.com) | Pre-flight AI security guard, startup code audits & non-custodial crypto/fiat settlement |
+| **VeriTempus** | [veritempus.com](https://veritempus.com) | Zero-knowledge `SHA-256` & Bitcoin OpenTimestamps (`.ots`) digital notary |
+| **VPI ColdPrint** | [coldprint.vpihive.com](https://coldprint.vpihive.com) | 500-year analog-digital archival studio (`QR-H + ECC20` optical & 316L steel cold storage) |
+| **Threshold Walker** | [thresholdwalker.org](https://thresholdwalker.org) | Sovereign Sentinel, Highland orbital/Sentinel-2 telemetry, raw Scottish quartz dispatch & 11-volume cryptographic forensic ledger |
+| **VPiHive** | [vpihive.com](https://vpihive.com) | Self-hosted ActivityPub Fediverse social network, live radio & P2P community |
+| **VPI-Matrix** | [matrix.vpihive.com](https://matrix.vpihive.com) | Polyglot sovereign Matrix homeserver (`@creator01:vpihive.com`) |
+| **VPI Legacy Vault** | [legacy.vpihive.com](https://legacy.vpihive.com) | Scottish Confirmation, Last Will, Testament & Letter of Wishes continuity vault |
+| **VPI Patient & Audit** | [patient.vpihive.com](https://patient.vpihive.com) | Blockchain-anchored medical ID, local AI health guard & zero-PII clinical record integrity |
+| **VPI Architect** | [architect.vpihive.com](https://architect.vpihive.com) | Sovereign systems profile & master architectural overview |
 
 ---
 
-## 🤝 Connect with the Operator
+### Open-Standards & CLI Repositories (`v1.0.0`)
 
-*   **Location:** Aberdeen, Scotland (City Campus Tech Hub Hub)
-*   **Enterprise Entity:** InsideJob Consultant LLP (Managing Partner)
-*   **Operational Stance:** *“If an adversary can exploit a delay factor, your boundary has already collapsed. Audit from the inside out.”*
+- **[vpi-dark-cli](https://github.comLiamC-VPI/vpi-dark-cli)** — Open-source CLI for VPI Going Dark (`AES-256-GCM` `#fragment` encryption & Canary Tripwires)
+- **[vpi-veritempus-spec](https://github.comLiamC-VPI/vpi-veritempus-spec)** — Zero-knowledge `SHA-256` & Bitcoin OpenTimestamps (`.ots`) notary specification
+- **[vpi-cp1-spec](https://github.comLiamC-VPI/vpi-cp1-spec)** — VPI-CP1 500-year analog-digital archival specification (`QR-H + ECC20 + Reed-Solomon`)
+- **[vpi-sovereign-guides](https://github.comLiamC-VPI/vpi-sovereign-guides)** — Public Scottish Confirmation, executor duties & UK Letters of Wishes compliance guides
 
 ---
 
+### Direct Encrypted Contact
+
+- **Location:** Aberdeen, Scotland (Scots Law Jurisdiction)
+- **Encrypted Signal:** `LC_VPI.48`
+- **Fediverse / Matrix:** `@creator01@vpihive.com` / `@creator01:vpihive.com`
