@@ -31,7 +31,7 @@ Founder and sole systems architect behind the **VPI Sovereign Ecosystem**, **Ver
 | **VPiHive** | [vpihive.com](https://vpihive.com) | Self-hosted ActivityPub Fediverse social network, live radio & P2P community |
 | **VPI-Matrix** | [matrix.vpihive.com](https://matrix.vpihive.com) | Polyglot sovereign Matrix homeserver (`@creator01:vpihive.com`) |
 | **VPI Legacy Vault** | [legacy.vpihive.com](https://legacy.vpihive.com) | Scottish Confirmation, Last Will, Testament & Letter of Wishes continuity vault |
-| **VPI Patient & Audit** | [patient.vpihive.com](https://audit.vpihive.com) | https://medid.vpihive.com/ | Blockchain-anchored medical ID, local AI health guard (`VPI-MedGuard`) & zero-PII clinical record integrity |
+| **VPI Patient & Audit** | (https://audit.vpihive.com) | https://medid.vpihive.com/ | Blockchain-anchored medical ID, local AI health guard (`VPI-MedGuard`) & zero-PII clinical record integrity |
 | **VPI Architect** | [architect.vpihive.com](https://architect.vpihive.com) | Sovereign systems profile & master architectural overview |
 
 ---
