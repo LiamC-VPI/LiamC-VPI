@@ -49,4 +49,4 @@ Founder and sole systems architect behind the **VPI Sovereign Ecosystem**, **Ver
 
 - **Location:** Aberdeen, Scotland (Scots Law Jurisdiction)
 - **Encrypted Signal:** `LC_VPI.48`
-- **Fediverse / Matrix:** `@creator01@vpihive.com` / `@creator01:vpihive.com`
+- **Fediverse / Matrix:** `@creator01@vpihive.com`
